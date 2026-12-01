@@ -1,0 +1,17 @@
+# virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# keys and local settings
+.env
+*.key
+
+# system files
+.DS_Store
+Thumbs.db

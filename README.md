@@ -1,34 +1,14 @@
-# Init IS310 Homework
+# IS 310 Coding Assignments
 
-## Proof of Installation
+## Culture As Data, Fall 2026
 
-1. Slack
+My coding assignments for IS 310 at the University of Illinois Urbana-Champaign. I am Vedant Patel (GitHub: Vedant5786).
 
-Joined the DH@UIUC Slack workspace and the is310-fall-2026 channel.
-
-![Slack](images/slack-installation.png)
-
-2. Hypothesis
-
-Created a Hypothesis account and joined the IS310-Fall-2026 group.
-
-![Hypothesis](images/hypothesis-installation.png)
-
-3. GitHub
-
-GitHub account created, username: [YOUR GITHUB USERNAME]
-
-4. Python
-
-![Python Installation](images/python-installation.png)
-
-5. Git
-
-![Git Installation](images/git-installation.png)
-
-6. VS Code
-
-![VS Code Installation](images/vscode-installation.png)
-
-## AI Tool/Workflow
-I plan to use Claude as my AI tool this semester, mainly for troubleshooting git errors and explaining code I don't understand.
+- [init_is310](init_is310/): proof of installation and my AI workflow
+- [command-line-maze](command-line-maze/): a maze about money in college sports
+- [source-and-style](source-and-style/): inspecting Wikimedia Commons and a page about one digitized photograph
+- [python-scripting](python-scripting/): first Python script (extra credit)
+- [python-libraries](python-libraries/): command line and HTML data entry with Rich
+- [web-scraping](web-scraping/): scraping Tolkien Gateway
+- [api-getting-data](api-getting-data/): connecting the Tolkien Gateway API and Open Library
+- [pandas-eda](pandas-eda/): exploring the Top 500 "Greatest" Novels dataset

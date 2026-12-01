@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College NIL to NFL Data Entry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>College NIL to NFL Data Entry</h1>
+    <p>This page collects the same fields as <code>cli_data_entry.py</code>. Fill in every field, add the record, and download your records as a CSV when you are done.</p>
+
+    <form id="entry-form" novalidate>
+      <label for="player">Player name</label>
+      <input type="text" id="player" name="player">
+
+      <label for="college">College</label>
+      <input type="text" id="college" name="college">
+
+      <label for="position">Position (QB, WR, etc.)</label>
+      <input type="text" id="position" name="position">
+
+      <label for="nil_value">On3 NIL valuation in US dollars (0 if unknown)</label>
+      <input type="number" id="nil_value" name="nil_value" min="0">
+
+      <label for="draft_result">Draft result (round and pick, or Undrafted)</label>
+      <input type="text" id="draft_result" name="draft_result">
+
+      <label for="rookie_contract">Rookie contract total in US dollars (0 if unknown)</label>
+      <input type="number" id="rookie_contract" name="rookie_contract" min="0">
+
+      <p id="error-message" role="alert"></p>
+      <button type="submit">Add record</button>
+    </form>
+
+    <h2>Records</h2>
+    <p id="empty-message">No records yet.</p>
+    <table id="records-table" hidden>
+      <thead>
+        <tr>
+          <th>Player</th><th>College</th><th>Pos</th><th>NIL value</th><th>Draft result</th><th>Rookie contract</th>
+        </tr>
+      </thead>
+      <tbody id="records-body"></tbody>
+    </table>
+
+    <button type="button" id="download-button" hidden>Download CSV</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

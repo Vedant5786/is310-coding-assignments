@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Grange circa 1923</title>
+  <style>
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: #fdf8f0;
+      color: #222;
+      line-height: 1.6;
+      margin: 0;
+    }
+    header {
+      background-color: #13294b;
+      color: white;
+      padding: 24px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2em; }
+    header p { margin: 6px 0 0; color: #e8d9c0; }
+    .container {
+      max-width: 820px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    .object {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      align-items: flex-start;
+    }
+    .object img {
+      width: 280px;
+      max-width: 100%;
+      border: 6px solid white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    .metadata { flex: 1; min-width: 260px; }
+    h2 { color: #13294b; border-bottom: 2px solid #e84a27; padding-bottom: 4px; }
+    li { margin-bottom: 4px; }
+    a { color: #b53215; }
+    footer { text-align: center; color: #666; font-size: 0.9em; margin: 40px 0 20px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Red Grange circa 1923</h1>
+    <p>A digitized photograph from Wikimedia Commons</p>
+  </header>
+
+  <div class="container">
+
+    <div class="object">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Red_Grange_circa_1923.jpg"
+           alt="Black and white photograph of Red Grange in a football uniform when he played for the University of Illinois">
+
+      <div class="metadata">
+        <h2>Metadata</h2>
+        <ul>
+          <li><strong>Title:</strong> Red Grange circa 1923</li>
+          <li><strong>Creator:</strong> Underwood &amp; Underwood</li>
+          <li><strong>Date:</strong> November 30, 1923, according to the date stamp on the photograph</li>
+          <li><strong>Subject:</strong> Harold "Red" Grange, University of Illinois football</li>
+          <li><strong>Format:</strong> JPEG image, 482 by 683 pixels</li>
+          <li><strong>Rights:</strong> Public domain (listed on Commons as published before 1978 with no copyright mark)</li>
+          <li><strong>Held by:</strong> Wikimedia Commons</li>
+        </ul>
+      </div>
+    </div>
+
+    <div>
+      <h2>What this object represents</h2>
+      <p>
+        The Commons description says this is a photo of Red Grange when he was playing at the
+        University of Illinois. Grange played halfback for Illinois from 1923 to 1925, and in
+        November 1925 he signed with the Chicago Bears right after his last college game.
+        I chose this photograph for my group project on the business of college sports because
+        it comes from a moment when a college star turned his fame into a paid professional career.
+        Nearly a century later, the same question is still being argued: how much is an athlete's
+        name worth, and who gets paid for it?
+      </p>
+      <p id="age-note"></p>
+    </div>
+
+    <div>
+      <h2>Links</h2>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Red_Grange_circa_1923.jpg" target="_blank">The object page on Wikimedia Commons</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/Category:Red_Grange" target="_blank">The Red Grange category in the original collection</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Red_Grange" target="_blank">Red Grange on Wikipedia</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>Built for IS 310, Culture As Data, Fall 2026. Image and metadata from Wikimedia Commons.</p>
+  </footer>
+
+  <script>
+    // Show how old the photograph is, using the date on the stamp.
+    var years = new Date().getFullYear() - 1923;
+    document.getElementById("age-note").textContent =
+      "This photograph is about " + years + " years old.";
+  </script>
+
+</body>
+</html>
